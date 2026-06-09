@@ -1,0 +1,22 @@
+# Entornos virtuales (No se suben porque son muy pesados)
+env/
+venv/
+ENV/
+.venv/
+
+# Archivos compilados de Python
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Base de datos local (Contiene tus contraseñas de prueba, no debe ir a GitHub)
+instance/
+*.db
+*.sqlite
+
+# Archivos de configuración del sistema o IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

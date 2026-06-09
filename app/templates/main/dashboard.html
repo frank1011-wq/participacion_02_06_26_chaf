@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+    <h1>Dashboard de Administración</h1>
+<div class="alert alert-success">Usuario autenticado:
+    <strong>{{ current_user.username }}</strong>
+</div>
+
+<div class="d-grid gap-3 col-6">
+
+    <a href="/miembros"class="btn btn-primary">Gestión de Miembros</a>
+
+    <a href="/tareas" class="btn btn-success">Gestión de Tareas</a>
+
+    <a href="/logout"class="btn btn-danger">Cerrar Sesión</a>
+
+</div>
+
+{% endblock %}
